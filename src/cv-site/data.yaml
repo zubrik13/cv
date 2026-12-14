@@ -147,6 +147,8 @@ education:
       Undergraduate coursework: machine building technologies
 
 certifications:
+  - name: "AWS Certified Advanced Networking – Specialty"
+    url: "https://www.credly.com/badges/fd11143d-02ae-497a-998e-242150706637/public_url"
   - name: "Terraform Associate (004)"
     url: "https://www.credly.com/badges/b0726aee-e15f-4169-9189-09f3090ef28c/public_url"
   - name: "Kubernetes Security Essentials"
@@ -167,6 +169,7 @@ certifications:
   #   url: "https://www.credly.com/badges/b31f4057-9530-450e-8deb-5ea158093020/public_url"
 
 badges:
+  - id: "fd11143d-02ae-497a-998e-242150706637"
   - id: "b0726aee-e15f-4169-9189-09f3090ef28c"
   - id: "02bac719-36ac-4c33-8219-de55a0693370"
   - id: "e94b53bb-294a-461d-aa00-adeee0b5181b"
