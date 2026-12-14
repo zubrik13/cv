@@ -13,6 +13,7 @@ item are in the [2026-11-21 optimization review](../process/specs/2026-11-21-cod
 - PDF CV fits 2 A4 pages; Terraform Associate badge updated to 004
 - `<head>`: viewport, `lang`, Open Graph `property=` tags, filled description (#3, #4)
 - Removed the defunct Universal Analytics tag (#5)
+- AWS Certified Advanced Networking – Specialty (2026-12-14) added: web badge, PDF CV sidebar and links
 - HTTPS: already enforced by Cloudflare in front of Pages (HTTP → 301 → HTTPS, valid `*.zubrik.me` cert). The GitHub "Enforce HTTPS" toggle cannot be used behind a proxy; no change needed (#9)
 
 ## Now
